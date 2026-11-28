@@ -1,0 +1,9 @@
+run 1 profile B: conceal median 103.9 us, deconceal median 106.9 us, checks {'recovered_ok': 200, 'expected_ok': 200, 'distinct_ephemeral_keys': 100, 'scheme_output_sizes': [46]}
+run 1 profile A: conceal median 89.1 us, deconceal median 55.5 us, checks {'recovered_ok': 200, 'expected_ok': 200, 'distinct_ephemeral_keys': 100, 'scheme_output_sizes': [45]}
+wrote results/raw/smoke
+run 1 A conceal: cpu 0.009s util 1.000 rss+0 KiB py_peak 0.9 KiB
+run 1 A deconceal: cpu 0.005s util 1.001 rss+0 KiB py_peak 1.0 KiB
+run 1 A hn_keygen: cpu 0.003s util 1.001 rss+0 KiB py_peak 0.1 KiB
+run 1 B conceal: cpu 0.010s util 1.000 rss+0 KiB py_peak 0.9 KiB
+run 1 B deconceal: cpu 0.010s util 1.000 rss+0 KiB py_peak 1.0 KiB
+run 1 B hn_keygen: cpu 0.002s util 1.001 rss+0 KiB py_peak 0.1 KiB

@@ -1,0 +1,47 @@
+run 1 profile B: conceal median 98.6 us, deconceal median 99.3 us, checks {'recovered_ok': 20000, 'expected_ok': 20000, 'distinct_ephemeral_keys': 10000, 'scheme_output_sizes': [46]}
+run 1 profile A: conceal median 63.3 us, deconceal median 37.9 us, checks {'recovered_ok': 20000, 'expected_ok': 20000, 'distinct_ephemeral_keys': 10000, 'scheme_output_sizes': [45]}
+run 2 profile A: conceal median 65.5 us, deconceal median 38.9 us, checks {'recovered_ok': 20000, 'expected_ok': 20000, 'distinct_ephemeral_keys': 10000, 'scheme_output_sizes': [45]}
+run 2 profile B: conceal median 86.9 us, deconceal median 88.5 us, checks {'recovered_ok': 20000, 'expected_ok': 20000, 'distinct_ephemeral_keys': 10000, 'scheme_output_sizes': [46]}
+run 3 profile A: conceal median 78.2 us, deconceal median 46.8 us, checks {'recovered_ok': 20000, 'expected_ok': 20000, 'distinct_ephemeral_keys': 10000, 'scheme_output_sizes': [45]}
+run 3 profile B: conceal median 94.4 us, deconceal median 95.9 us, checks {'recovered_ok': 20000, 'expected_ok': 20000, 'distinct_ephemeral_keys': 10000, 'scheme_output_sizes': [46]}
+run 4 profile B: conceal median 90.2 us, deconceal median 90.6 us, checks {'recovered_ok': 20000, 'expected_ok': 20000, 'distinct_ephemeral_keys': 10000, 'scheme_output_sizes': [46]}
+run 4 profile A: conceal median 77.7 us, deconceal median 46.6 us, checks {'recovered_ok': 20000, 'expected_ok': 20000, 'distinct_ephemeral_keys': 10000, 'scheme_output_sizes': [45]}
+run 5 profile B: conceal median 98.1 us, deconceal median 99.0 us, checks {'recovered_ok': 20000, 'expected_ok': 20000, 'distinct_ephemeral_keys': 10000, 'scheme_output_sizes': [46]}
+run 5 profile A: conceal median 76.2 us, deconceal median 45.6 us, checks {'recovered_ok': 20000, 'expected_ok': 20000, 'distinct_ephemeral_keys': 10000, 'scheme_output_sizes': [45]}
+wrote ./results/raw/final
+run 1 A conceal: cpu 0.805s util 0.997 rss+0 KiB py_peak 0.9 KiB
+run 1 A deconceal: cpu 0.489s util 0.988 rss+0 KiB py_peak 1.0 KiB
+run 1 A hn_keygen: cpu 0.277s util 0.982 rss+0 KiB py_peak 0.2 KiB
+run 1 B conceal: cpu 0.977s util 0.962 rss+0 KiB py_peak 0.9 KiB
+run 1 B deconceal: cpu 1.015s util 1.000 rss+0 KiB py_peak 1.0 KiB
+run 1 B hn_keygen: cpu 0.165s util 1.000 rss+0 KiB py_peak 0.2 KiB
+run 2 B conceal: cpu 0.999s util 1.000 rss+0 KiB py_peak 0.9 KiB
+run 2 B deconceal: cpu 0.843s util 0.994 rss+0 KiB py_peak 1.0 KiB
+run 2 B hn_keygen: cpu 0.169s util 0.998 rss+0 KiB py_peak 0.2 KiB
+run 2 A conceal: cpu 0.661s util 0.926 rss+0 KiB py_peak 0.9 KiB
+run 2 A deconceal: cpu 0.405s util 1.000 rss+0 KiB py_peak 1.0 KiB
+run 2 A hn_keygen: cpu 0.265s util 1.000 rss+0 KiB py_peak 0.2 KiB
+run 3 A conceal: cpu 0.709s util 1.000 rss+0 KiB py_peak 0.9 KiB
+run 3 A deconceal: cpu 0.480s util 1.000 rss+0 KiB py_peak 1.0 KiB
+run 3 A hn_keygen: cpu 0.288s util 1.000 rss+0 KiB py_peak 0.2 KiB
+run 3 B conceal: cpu 0.998s util 1.000 rss+0 KiB py_peak 0.9 KiB
+run 3 B deconceal: cpu 0.816s util 1.000 rss+0 KiB py_peak 1.0 KiB
+run 3 B hn_keygen: cpu 0.167s util 1.000 rss+0 KiB py_peak 0.2 KiB
+run 4 B conceal: cpu 0.955s util 0.999 rss+0 KiB py_peak 0.9 KiB
+run 4 B deconceal: cpu 0.903s util 1.000 rss+0 KiB py_peak 1.0 KiB
+run 4 B hn_keygen: cpu 0.192s util 0.986 rss+0 KiB py_peak 0.2 KiB
+run 4 A conceal: cpu 0.744s util 0.976 rss+0 KiB py_peak 0.9 KiB
+run 4 A deconceal: cpu 0.431s util 0.996 rss+0 KiB py_peak 1.0 KiB
+run 4 A hn_keygen: cpu 0.299s util 1.000 rss+0 KiB py_peak 0.2 KiB
+run 5 A conceal: cpu 0.734s util 0.995 rss+0 KiB py_peak 0.9 KiB
+run 5 A deconceal: cpu 0.500s util 0.999 rss+0 KiB py_peak 1.0 KiB
+run 5 A hn_keygen: cpu 0.292s util 0.993 rss+0 KiB py_peak 0.2 KiB
+run 5 B conceal: cpu 1.121s util 0.993 rss+0 KiB py_peak 0.9 KiB
+run 5 B deconceal: cpu 0.968s util 0.991 rss+0 KiB py_peak 1.0 KiB
+run 5 B hn_keygen: cpu 0.171s util 1.000 rss+0 KiB py_peak 0.2 KiB
+tables -> ./results/tables/final
+figures (18) -> ./results/figures/final
+
+real	1m58.395s
+user	1m54.236s
+sys	0m0.955s

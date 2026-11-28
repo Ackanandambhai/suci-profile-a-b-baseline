@@ -1,0 +1,23 @@
+date_utc: 2026-11-27T17:48:45Z
+kernel: 7.0.0-44-generic
+sctp_module_loaded: no
+nr-ue: not found
+nr-gnb: not found
+UERANSIM source commit: 4f45e18f80b0684f7d6e29f1fea0f579e9243d68
+open5gs-amfd: not found 
+open5gs-udmd: not found 
+open5gs-ausfd: not found 
+service open5gs-amfd: inactive
+unknown
+service open5gs-udmd: inactive
+unknown
+service open5gs-ausfd: inactive
+unknown
+service open5gs-nrfd: inactive
+unknown
+service mongod: inactive
+unknown
+udm.yaml hnet entries:
+tshark: not found
+dumpcap capabilities: 
+written: environment/network_prerequisites.txt

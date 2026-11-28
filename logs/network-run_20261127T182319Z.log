@@ -1,0 +1,4 @@
+Packet capture needs elevated privileges on this host. Use sudo for tshark? [y/N] trials per profile: 1, timeout: 20s, interface: lo
+2026-11-27T18:23:25Z profile=a trial=1 ue_log_success=1 start=1795803803.260843360
+2026-11-27T18:23:30Z profile=b trial=1 ue_log_success=1 start=1795803808.003149401
+captures in captures/profile_a and captures/profile_b; analyse with scripts/run_all.sh network-analyze

@@ -1,0 +1,14 @@
+creating .venv with Python 3.14.4
+The virtual environment was not created successfully because ensurepip is not
+available.  On Debian/Ubuntu systems, you need to install the python3-venv
+package using the following command.
+
+    apt install python3.14-venv
+
+You may need to use sudo with that command.  After installing the python3-venv
+package, recreate your virtual environment.
+
+Failing command: $PROJECT_ROOT/.venv/bin/python3.14
+
+venv creation failed. On Ubuntu this usually needs the system package python3-venv
+(sudo apt install python3-venv), or set PYTHON=$HOME/miniconda3/bin/python3 and re-run.

@@ -1,0 +1,5 @@
+profile A: key id 1, public key e72636c4054ffe0dd9640aaeba23f52fb7b6dd3815e85cff54521b9c46a0495f, private key keys/profile_a/curve25519-1.key
+profile B: key id 2, public key 03ba07bd8bf95da6a58fb7276f9f658ce1163606768342eeba089dda1dfc6755f8, private key keys/profile_b/secp256r1-2.key
+rendered configs/ueransim/generated/ue-profile-[ab].yaml and configs/open5gs/generated/udm-hnet.yaml
+open5gs-udmd restarted
+project-local Open5GS: keys installed in packages/open5gs/etc/open5gs/hnet (backup: configs/open5gs/backups/20261127T181520Z)

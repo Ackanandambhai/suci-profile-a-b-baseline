@@ -1,0 +1,32 @@
+# Experimental configuration. Synthetic identities only; values are
+# configurable experiment parameters, not 3GPP requirements.
+subscriber:
+  supi: imsi-999700000000001
+  mcc: "999"
+  mnc: "70"
+  mnc_length: 2
+  msin: "0000000001"
+  routing_indicator: "0000"
+  # Authentication credentials of the synthetic subscriber, taken from the
+  # official UERANSIM open5gs-ue.yaml so that Open5GS and UERANSIM agree.
+  k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+  opc: E8ED289DEBA952E4283B54E88E6183CA
+  amf: "8000"
+profiles:
+  A:
+    protection_scheme_id: 1
+    hn_public_key_id: 1
+  B:
+    protection_scheme_id: 2
+    hn_public_key_id: 2
+benchmark:
+  smoke_iterations: 100
+  preliminary_iterations: 1000
+  final_iterations: 10000
+  runs: 5
+  warmup: 100
+  seed: 20261127
+network:
+  trials_per_profile: 30
+  registration_timeout_s: 20
+  capture_interface: lo

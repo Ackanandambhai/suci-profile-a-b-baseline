@@ -1,0 +1,408 @@
+{
+  "experiment": "suci_latency",
+  "label": "preliminary",
+  "parameters": {
+    "iterations": 1000,
+    "runs": 5,
+    "warmup": 100,
+    "seed": 20261127,
+    "supi": "imsi-999700000000001",
+    "scheme_input_hex": "0000000010",
+    "timer": "time.perf_counter_ns",
+    "timer_resolution_s": 1e-09,
+    "gc_disabled_in_timed_loops": true
+  },
+  "host": {
+    "cpu_model": "Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz",
+    "logical_cpus": 8,
+    "physical_cores": 4,
+    "memory_gib": 14.99,
+    "os": "Ubuntu 26.04.1 LTS",
+    "kernel": "7.0.0-44-generic",
+    "machine": "x86_64",
+    "virtualised": "none"
+  },
+  "software": {
+    "python": "3.14.7",
+    "python_implementation": "CPython",
+    "cryptography": "50.0.1",
+    "cryptography_openssl": "OpenSSL 4.0.2 25 Aug 2026",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1",
+    "yaml": "6.0.3",
+    "system_openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)"
+  },
+  "conditions": {
+    "timestamp_utc": "2026-11-27T17:25:15.316975+00:00",
+    "loadavg_1_5_15": [
+      0.34619140625,
+      0.27587890625,
+      0.21240234375
+    ],
+    "cpu_percent_system": 0.0,
+    "cpu_freq_mhz": {
+      "current": 800.0,
+      "min": 800.0,
+      "max": 4100.0
+    },
+    "max_temperature_c_by_sensor": {
+      "nvme": 37.85,
+      "pch_cannonlake": 49.0,
+      "iwlwifi_1": 41.0,
+      "coretemp": 52.0
+    },
+    "cpu_governor": "powersave",
+    "intel_no_turbo": "0"
+  },
+  "runs": [
+    {
+      "run": 1,
+      "profile_order": [
+        "B",
+        "A"
+      ],
+      "conditions_start": {
+        "timestamp_utc": "2026-11-27T17:25:15.540144+00:00",
+        "loadavg_1_5_15": [
+          0.34619140625,
+          0.27587890625,
+          0.21240234375
+        ],
+        "cpu_percent_system": 0.6,
+        "cpu_freq_mhz": {
+          "current": 1212.2337499999999,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 37.85,
+          "pch_cannonlake": 49.0,
+          "iwlwifi_1": 41.0,
+          "coretemp": 52.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      },
+      "profiles": {
+        "B": {
+          "recovered_ok": 2000,
+          "expected_ok": 2000,
+          "distinct_ephemeral_keys": 1000,
+          "scheme_output_sizes": [
+            46
+          ]
+        },
+        "A": {
+          "recovered_ok": 2000,
+          "expected_ok": 2000,
+          "distinct_ephemeral_keys": 1000,
+          "scheme_output_sizes": [
+            45
+          ]
+        }
+      },
+      "conditions_end": {
+        "timestamp_utc": "2026-11-27T17:25:16.981549+00:00",
+        "loadavg_1_5_15": [
+          0.34619140625,
+          0.27587890625,
+          0.21240234375
+        ],
+        "cpu_percent_system": 0.6,
+        "cpu_freq_mhz": {
+          "current": 800.0,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 37.85,
+          "pch_cannonlake": 49.0,
+          "iwlwifi_1": 41.0,
+          "coretemp": 52.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      }
+    },
+    {
+      "run": 2,
+      "profile_order": [
+        "A",
+        "B"
+      ],
+      "conditions_start": {
+        "timestamp_utc": "2026-11-27T17:25:17.204788+00:00",
+        "loadavg_1_5_15": [
+          0.34619140625,
+          0.27587890625,
+          0.21240234375
+        ],
+        "cpu_percent_system": 0.0,
+        "cpu_freq_mhz": {
+          "current": 1625.309,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 37.85,
+          "pch_cannonlake": 50.0,
+          "iwlwifi_1": 41.0,
+          "coretemp": 52.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      },
+      "profiles": {
+        "A": {
+          "recovered_ok": 2000,
+          "expected_ok": 2000,
+          "distinct_ephemeral_keys": 1000,
+          "scheme_output_sizes": [
+            45
+          ]
+        },
+        "B": {
+          "recovered_ok": 2000,
+          "expected_ok": 2000,
+          "distinct_ephemeral_keys": 1000,
+          "scheme_output_sizes": [
+            46
+          ]
+        }
+      },
+      "conditions_end": {
+        "timestamp_utc": "2026-11-27T17:25:18.654128+00:00",
+        "loadavg_1_5_15": [
+          0.39892578125,
+          0.2880859375,
+          0.216796875
+        ],
+        "cpu_percent_system": 0.6,
+        "cpu_freq_mhz": {
+          "current": 1211.32675,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 38.85,
+          "pch_cannonlake": 49.0,
+          "iwlwifi_1": 41.0,
+          "coretemp": 52.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      }
+    },
+    {
+      "run": 3,
+      "profile_order": [
+        "A",
+        "B"
+      ],
+      "conditions_start": {
+        "timestamp_utc": "2026-11-27T17:25:18.877023+00:00",
+        "loadavg_1_5_15": [
+          0.39892578125,
+          0.2880859375,
+          0.216796875
+        ],
+        "cpu_percent_system": 0.0,
+        "cpu_freq_mhz": {
+          "current": 1211.9405,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 38.85,
+          "pch_cannonlake": 51.0,
+          "iwlwifi_1": 41.0,
+          "coretemp": 52.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      },
+      "profiles": {
+        "A": {
+          "recovered_ok": 2000,
+          "expected_ok": 2000,
+          "distinct_ephemeral_keys": 1000,
+          "scheme_output_sizes": [
+            45
+          ]
+        },
+        "B": {
+          "recovered_ok": 2000,
+          "expected_ok": 2000,
+          "distinct_ephemeral_keys": 1000,
+          "scheme_output_sizes": [
+            46
+          ]
+        }
+      },
+      "conditions_end": {
+        "timestamp_utc": "2026-11-27T17:25:20.319162+00:00",
+        "loadavg_1_5_15": [
+          0.39892578125,
+          0.2880859375,
+          0.216796875
+        ],
+        "cpu_percent_system": 0.6,
+        "cpu_freq_mhz": {
+          "current": 2854.2656249999995,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 38.85,
+          "pch_cannonlake": 50.0,
+          "iwlwifi_1": 43.0,
+          "coretemp": 51.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      }
+    },
+    {
+      "run": 4,
+      "profile_order": [
+        "B",
+        "A"
+      ],
+      "conditions_start": {
+        "timestamp_utc": "2026-11-27T17:25:20.541804+00:00",
+        "loadavg_1_5_15": [
+          0.39892578125,
+          0.2880859375,
+          0.216796875
+        ],
+        "cpu_percent_system": 0.0,
+        "cpu_freq_mhz": {
+          "current": 800.0,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 38.85,
+          "pch_cannonlake": 50.0,
+          "iwlwifi_1": 43.0,
+          "coretemp": 51.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      },
+      "profiles": {
+        "B": {
+          "recovered_ok": 2000,
+          "expected_ok": 2000,
+          "distinct_ephemeral_keys": 1000,
+          "scheme_output_sizes": [
+            46
+          ]
+        },
+        "A": {
+          "recovered_ok": 2000,
+          "expected_ok": 2000,
+          "distinct_ephemeral_keys": 1000,
+          "scheme_output_sizes": [
+            45
+          ]
+        }
+      },
+      "conditions_end": {
+        "timestamp_utc": "2026-11-27T17:25:21.981075+00:00",
+        "loadavg_1_5_15": [
+          0.39892578125,
+          0.2880859375,
+          0.216796875
+        ],
+        "cpu_percent_system": 1.2,
+        "cpu_freq_mhz": {
+          "current": 2836.123625,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 38.85,
+          "pch_cannonlake": 50.0,
+          "iwlwifi_1": 41.0,
+          "coretemp": 52.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      }
+    },
+    {
+      "run": 5,
+      "profile_order": [
+        "B",
+        "A"
+      ],
+      "conditions_start": {
+        "timestamp_utc": "2026-11-27T17:25:22.204347+00:00",
+        "loadavg_1_5_15": [
+          0.39892578125,
+          0.2880859375,
+          0.216796875
+        ],
+        "cpu_percent_system": 0.0,
+        "cpu_freq_mhz": {
+          "current": 2434.94125,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 38.85,
+          "pch_cannonlake": 51.0,
+          "iwlwifi_1": 41.0,
+          "coretemp": 52.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      },
+      "profiles": {
+        "B": {
+          "recovered_ok": 2000,
+          "expected_ok": 2000,
+          "distinct_ephemeral_keys": 1000,
+          "scheme_output_sizes": [
+            46
+          ]
+        },
+        "A": {
+          "recovered_ok": 2000,
+          "expected_ok": 2000,
+          "distinct_ephemeral_keys": 1000,
+          "scheme_output_sizes": [
+            45
+          ]
+        }
+      },
+      "conditions_end": {
+        "timestamp_utc": "2026-11-27T17:25:23.793226+00:00",
+        "loadavg_1_5_15": [
+          0.447265625,
+          0.30029296875,
+          0.22119140625
+        ],
+        "cpu_percent_system": 1.9,
+        "cpu_freq_mhz": {
+          "current": 1969.1355,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 39.85,
+          "pch_cannonlake": 53.0,
+          "iwlwifi_1": 41.0,
+          "coretemp": 52.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      }
+    }
+  ]
+}

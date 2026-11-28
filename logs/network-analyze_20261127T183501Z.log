@@ -1,0 +1,1 @@
+tshark failed on trial_001.pcapng (exit 3): tshark: You don't have permission to read the file "~/5gsuci/captures/profile_a/trial_001.pcapng".

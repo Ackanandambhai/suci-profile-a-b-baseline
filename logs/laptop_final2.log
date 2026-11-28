@@ -1,0 +1,11 @@
+== audit: start 2026-11-27T18:47:19Z
+sanitized log files: 7
+logs/lab/mongod.log:10: absolute home path
+logs/lab/mongod.log:10: identity term
+logs/lab/mongod.log:13: absolute home path
+logs/lab/mongod.log:13: identity term
+logs/lab/mongod.log:84: absolute home path
+logs/lab/mongod.log:84: identity term
+logs/laptop_install.log:24: branding pattern \bclaude\b
+logs/network-install_20261127T175636Z.log:23: branding pattern \bclaude\b
+== audit: FAILED (see logs/audit_20261127T184719Z.log)

@@ -1,0 +1,2 @@
+operation,median_A_us,median_B_us,pct_diff_median_B_vs_A,mean_A_us,mean_B_us,pct_diff_mean_B_vs_A,welch_t_run_means,welch_p_run_means,hedges_g_run_means,mannwhitney_u_pooled,mannwhitney_p_pooled,cliffs_delta_pooled
+hn_keygen,33.759,22.309,-33.916881424212804,34.39609224,22.69964726,-34.00515645320296,-50.96098844098443,4.1762549889819537e-10,-29.111472697010797,27936215.5,0.0,-0.9776510276

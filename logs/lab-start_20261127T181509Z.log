@@ -1,0 +1,4 @@
+WARNING: sctp module not loaded (run: sudo modprobe sctp)
+mongod running
+open5gs NFs running: nrf scp ausf udm udr pcf nssf bsf amf
+gNB connected to AMF (NG Setup successful)

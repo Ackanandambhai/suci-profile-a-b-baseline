@@ -1,0 +1,26 @@
+\begin{tabular}{llrrrrrrrrrrrrrr}
+\toprule
+phase & profile & n & mean & median & sd & variance & min & max & p95 & p99 & iqr & ci95\_mean\_low & ci95\_mean\_high & runs & run\_mean\_sd \\
+\midrule
+conceal:ephemeral\_keygen & B & 100 & 27.086 & 27.044 & 0.563 & 0.317 & 26.425 & 32.024 & 27.554 & 27.766 & 0.334 & NaN & NaN & 1 & NaN \\
+conceal:shared\_secret & B & 100 & 52.116 & 51.888 & 0.990 & 0.980 & 51.668 & 56.465 & 52.627 & 56.433 & 0.182 & NaN & NaN & 1 & NaN \\
+conceal:kdf & B & 100 & 7.149 & 6.998 & 0.788 & 0.621 & 6.805 & 11.590 & 7.463 & 11.546 & 0.147 & NaN & NaN & 1 & NaN \\
+conceal:aes\_encrypt & B & 100 & 12.004 & 11.995 & 0.181 & 0.033 & 11.579 & 12.598 & 12.305 & 12.537 & 0.212 & NaN & NaN & 1 & NaN \\
+conceal:mac\_generate & B & 100 & 4.944 & 4.896 & 0.487 & 0.237 & 4.677 & 9.650 & 5.064 & 5.256 & 0.145 & NaN & NaN & 1 & NaN \\
+deconceal:parse\_validate & B & 100 & 30.501 & 30.365 & 0.810 & 0.656 & 29.832 & 35.170 & 30.947 & 34.803 & 0.302 & NaN & NaN & 1 & NaN \\
+deconceal:shared\_secret & B & 100 & 52.070 & 51.835 & 1.031 & 1.063 & 51.591 & 56.703 & 52.434 & 56.613 & 0.129 & NaN & NaN & 1 & NaN \\
+deconceal:kdf & B & 100 & 6.812 & 6.731 & 0.491 & 0.241 & 6.477 & 11.378 & 7.165 & 7.465 & 0.141 & NaN & NaN & 1 & NaN \\
+deconceal:mac\_verify & B & 100 & 4.623 & 4.604 & 0.115 & 0.013 & 4.401 & 4.935 & 4.865 & 4.928 & 0.131 & NaN & NaN & 1 & NaN \\
+deconceal:aes\_decrypt & B & 100 & 12.206 & 12.194 & 0.157 & 0.025 & 11.829 & 12.674 & 12.493 & 12.650 & 0.191 & NaN & NaN & 1 & NaN \\
+conceal:ephemeral\_keygen & A & 100 & 36.972 & 36.830 & 0.740 & 0.548 & 36.521 & 41.413 & 37.193 & 41.018 & 0.187 & NaN & NaN & 1 & NaN \\
+conceal:shared\_secret & A & 100 & 30.552 & 30.438 & 0.705 & 0.497 & 30.233 & 34.626 & 30.583 & 34.493 & 0.098 & NaN & NaN & 1 & NaN \\
+conceal:kdf & A & 100 & 6.485 & 6.424 & 0.478 & 0.228 & 6.217 & 11.010 & 6.832 & 7.010 & 0.139 & NaN & NaN & 1 & NaN \\
+conceal:aes\_encrypt & A & 100 & 10.815 & 10.730 & 0.477 & 0.228 & 10.465 & 15.058 & 11.233 & 11.879 & 0.203 & NaN & NaN & 1 & NaN \\
+conceal:mac\_generate & A & 100 & 4.627 & 4.577 & 0.401 & 0.161 & 4.363 & 8.457 & 4.803 & 4.881 & 0.149 & NaN & NaN & 1 & NaN \\
+deconceal:parse\_validate & A & 100 & 4.932 & 4.880 & 0.449 & 0.201 & 4.637 & 9.228 & 5.074 & 5.374 & 0.139 & NaN & NaN & 1 & NaN \\
+deconceal:shared\_secret & A & 100 & 30.361 & 30.278 & 0.592 & 0.351 & 30.052 & 34.539 & 30.405 & 34.381 & 0.075 & NaN & NaN & 1 & NaN \\
+deconceal:kdf & A & 100 & 5.940 & 5.925 & 0.099 & 0.010 & 5.789 & 6.465 & 6.107 & 6.282 & 0.110 & NaN & NaN & 1 & NaN \\
+deconceal:mac\_verify & A & 100 & 3.918 & 3.899 & 0.105 & 0.011 & 3.756 & 4.309 & 4.111 & 4.264 & 0.119 & NaN & NaN & 1 & NaN \\
+deconceal:aes\_decrypt & A & 100 & 10.735 & 10.588 & 0.765 & 0.585 & 10.263 & 15.255 & 11.033 & 15.195 & 0.207 & NaN & NaN & 1 & NaN \\
+\bottomrule
+\end{tabular}

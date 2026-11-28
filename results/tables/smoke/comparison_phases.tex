@@ -1,0 +1,16 @@
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+phase & median\_A\_us & median\_B\_us & pct\_diff\_median\_B\_vs\_A & mean\_A\_us & mean\_B\_us & pct\_diff\_mean\_B\_vs\_A & welch\_t\_run\_means & welch\_p\_run\_means & hedges\_g\_run\_means & mannwhitney\_u\_pooled & mannwhitney\_p\_pooled & cliffs\_delta\_pooled \\
+\midrule
+conceal:ephemeral\_keygen & 36.830 & 27.044 & -26.569 & 36.972 & 27.086 & -26.741 & NaN & NaN & NaN & 0.000 & 0.000 & -1.000 \\
+conceal:shared\_secret & 30.438 & 51.888 & 70.471 & 30.552 & 52.116 & 70.582 & NaN & NaN & NaN & 10000.000 & 0.000 & 1.000 \\
+conceal:kdf & 6.424 & 6.998 & 8.936 & 6.485 & 7.149 & 10.237 & NaN & NaN & NaN & 9823.000 & 0.000 & 0.965 \\
+conceal:aes\_encrypt & 10.730 & 11.995 & 11.789 & 10.815 & 12.004 & 11.001 & NaN & NaN & NaN & 9884.000 & 0.000 & 0.977 \\
+conceal:mac\_generate & 4.577 & 4.896 & 6.981 & 4.627 & 4.944 & 6.857 & NaN & NaN & NaN & 9713.000 & 0.000 & 0.943 \\
+deconceal:parse\_validate & 4.880 & 30.365 & 522.180 & 4.932 & 30.501 & 518.431 & NaN & NaN & NaN & 10000.000 & 0.000 & 1.000 \\
+deconceal:shared\_secret & 30.278 & 51.835 & 71.195 & 30.361 & 52.070 & 71.501 & NaN & NaN & NaN & 10000.000 & 0.000 & 1.000 \\
+deconceal:kdf & 5.925 & 6.731 & 13.594 & 5.940 & 6.812 & 14.683 & NaN & NaN & NaN & 10000.000 & 0.000 & 1.000 \\
+deconceal:mac\_verify & 3.899 & 4.604 & 18.054 & 3.918 & 4.623 & 17.995 & NaN & NaN & NaN & 10000.000 & 0.000 & 1.000 \\
+deconceal:aes\_decrypt & 10.588 & 12.194 & 15.163 & 10.735 & 12.206 & 13.705 & NaN & NaN & NaN & 9700.000 & 0.000 & 0.940 \\
+\bottomrule
+\end{tabular}

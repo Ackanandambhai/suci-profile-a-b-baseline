@@ -1,0 +1,6 @@
+Packet capture needs elevated privileges on this host. Use sudo for tshark? [y/N] trials per profile: 1, timeout: 20s, interface: lo
+chown: cannot dereference '~/5gsuci/captures/profile_a/trial_001.pcapng': No such file or directory
+2026-11-27T18:19:19Z profile=a trial=1 ue_log_success=1 start=1795803557.595322529
+chown: cannot dereference '~/5gsuci/captures/profile_b/trial_001.pcapng': No such file or directory
+2026-11-27T18:19:24Z profile=b trial=1 ue_log_success=1 start=1795803562.766120120
+captures in captures/profile_a and captures/profile_b; analyse with scripts/run_all.sh network-analyze

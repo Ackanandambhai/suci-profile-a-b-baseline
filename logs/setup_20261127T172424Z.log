@@ -1,0 +1,3 @@
+removing incomplete virtual environment .venv
+creating .venv with Python 3.14.7
+environment ready: Python 3.14.7; details in environment/system_info.json and environment/pip_freeze.txt

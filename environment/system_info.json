@@ -1,0 +1,48 @@
+{
+  "host": {
+    "cpu_model": "Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz",
+    "logical_cpus": 8,
+    "physical_cores": 4,
+    "memory_gib": 14.99,
+    "os": "Ubuntu 26.04.1 LTS",
+    "kernel": "7.0.0-44-generic",
+    "machine": "x86_64",
+    "virtualised": "none"
+  },
+  "software": {
+    "python": "3.14.7",
+    "python_implementation": "CPython",
+    "cryptography": "50.0.1",
+    "cryptography_openssl": "OpenSSL 4.0.2 25 Aug 2026",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1",
+    "yaml": "6.0.3",
+    "system_openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)"
+  },
+  "conditions": {
+    "timestamp_utc": "2026-11-27T17:25:10.831896+00:00",
+    "loadavg_1_5_15": [
+      0.37646484375,
+      0.28076171875,
+      0.2138671875
+    ],
+    "cpu_percent_system": 0.0,
+    "cpu_freq_mhz": {
+      "current": 800.0,
+      "min": 800.0,
+      "max": 4100.0
+    },
+    "max_temperature_c_by_sensor": {
+      "nvme": 35.85,
+      "pch_cannonlake": 49.0,
+      "iwlwifi_1": 42.0,
+      "coretemp": 50.0
+    },
+    "cpu_governor": "powersave",
+    "intel_no_turbo": "0"
+  }
+}

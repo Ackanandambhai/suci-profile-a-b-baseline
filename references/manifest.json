@@ -1,0 +1,74 @@
+{
+  "3GPP_TS_23.003_23003-k10.zip": {
+    "sha256": "384e8627ab5bd47740c7f6fa19836f1c5c2014acb5b396b7c2b750c233a02453",
+    "bytes": 1063350,
+    "url": "https://www.3gpp.org/ftp/Specs/archive/23_series/23.003/23003-k10.zip",
+    "retrieved_utc": "2026-11-27"
+  },
+  "3GPP_TS_24.501_24501-k10.zip": {
+    "sha256": "aee7211c0ceb874eae5f9fdff86b8bc70debaa69c1243bbc4ab25722e565c741",
+    "bytes": 4385464,
+    "url": "https://www.3gpp.org/ftp/Specs/archive/24_series/24.501/24501-k10.zip",
+    "retrieved_utc": "2026-11-27"
+  },
+  "3GPP_TS_33.501_v19.7.0.zip": {
+    "sha256": "a32dabb71841ce669d556819fd101dbc05648bf812d64090ea3ff1f06feb403c",
+    "bytes": 7354442,
+    "url": "https://www.3gpp.org/ftp/Specs/archive/33_series/33.501/33501-j70.zip",
+    "retrieved_utc": "2026-11-27"
+  },
+  "ETSI_TS_133501_V19.7.0.pdf": {
+    "sha256": "a9331407330f3aaae79c3c990f1423a330a69ea0bd4fde68e52173ac6c41ac0f",
+    "bytes": 4305922,
+    "url": "https://www.etsi.org/deliver/etsi_ts/133500_133599/133501/19.07.00_60/ts_133501v190700p.pdf",
+    "retrieved_utc": "2026-11-27"
+  },
+  "NIST_FIPS_198-1.pdf": {
+    "sha256": "67661ba1407b391c799ff407471de18f36697af51d78a777e817c067ac30da23",
+    "bytes": 129454,
+    "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.198-1.pdf",
+    "retrieved_utc": "2026-11-27"
+  },
+  "NIST_FIPS_203.pdf": {
+    "sha256": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+    "bytes": 1252341,
+    "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf",
+    "retrieved_utc": "2026-11-27"
+  },
+  "NIST_SP_800-186.pdf": {
+    "sha256": "53c7cf3340528aaa0a7bbeaef947f2099568192367d4341a7d4abceb55f78432",
+    "bytes": 2983258,
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf",
+    "retrieved_utc": "2026-11-27"
+  },
+  "NIST_SP_800-38A.pdf": {
+    "sha256": "66821162de1e7130c5fb5eedb22140d8d6d013ec51af4550bb095c2a9481a00e",
+    "bytes": 378266,
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-38a.pdf",
+    "retrieved_utc": "2026-11-27"
+  },
+  "NIST_SP_800-57pt1r5.pdf": {
+    "sha256": "cc32391022c1382ac7c91490f6bcc8838e0f889925270da23ef4e800e2ecb7ad",
+    "bytes": 1688080,
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf",
+    "retrieved_utc": "2026-11-27"
+  },
+  "RFC7748.txt": {
+    "sha256": "279ca0ecc5e92e2962e27b846986aeb74729d9dd34bd4a04a362f80dcb596ad3",
+    "bytes": 39298,
+    "url": "https://www.rfc-editor.org/rfc/rfc7748.txt",
+    "retrieved_utc": "2026-11-27"
+  },
+  "SEC1_v2.pdf": {
+    "sha256": "54687189af3de645756a30a801b596fd14c6566992c13bfd58eede399f324a89",
+    "bytes": 970457,
+    "url": "https://www.secg.org/sec1-v2.pdf",
+    "retrieved_utc": "2026-11-27"
+  },
+  "SEC2_v2.pdf": {
+    "sha256": "87b8f3703364ed5b21ba8582e411cc0cbf477bcaa3f4f45e0d6580d1c00d9952",
+    "bytes": 306784,
+    "url": "https://www.secg.org/sec2-v2.pdf",
+    "retrieved_utc": "2026-11-27"
+  }
+}

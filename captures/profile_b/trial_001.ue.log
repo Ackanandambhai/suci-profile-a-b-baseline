@@ -1,0 +1,37 @@
+UERANSIM v3.3.0
+[2026-11-27 23:53:28.009] [nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-27 23:53:28.009] [rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-27 23:53:28.009] [nas] [info] Selected plmn[999/70]
+[2026-11-27 23:53:28.009] [rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-27 23:53:28.009] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-27 23:53:28.009] [nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-27 23:53:28.009] [nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-27 23:53:28.009] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-27 23:53:28.009] [nas] [debug] Sending Initial Registration
+[2026-11-27 23:53:28.011] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-27 23:53:28.011] [rrc] [debug] Sending RRC Setup Request
+[2026-11-27 23:53:28.011] [rrc] [info] RRC connection established
+[2026-11-27 23:53:28.011] [rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-27 23:53:28.011] [nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-27 23:53:28.017] [nas] [debug] Authentication Request received
+[2026-11-27 23:53:28.017] [nas] [debug] Received SQN [000000000081]
+[2026-11-27 23:53:28.017] [nas] [debug] SQN-MS [000000000000]
+[2026-11-27 23:53:28.020] [nas] [debug] Security Mode Command received
+[2026-11-27 23:53:28.021] [nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-27 23:53:28.027] [nas] [debug] Registration accept received
+[2026-11-27 23:53:28.027] [nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-27 23:53:28.027] [nas] [debug] Sending Registration Complete
+[2026-11-27 23:53:28.027] [nas] [info] Initial Registration is successful
+[2026-11-27 23:53:28.027] [nas] [debug] Sending PDU Session Establishment Request
+[2026-11-27 23:53:28.028] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-27 23:53:28.231] [nas] [debug] Configuration Update Command received
+[2026-11-27 23:53:28.233] [nas] [error] SM forwarding failure for message type[193] with cause[PAYLOAD_NOT_FORWARDED]
+[2026-11-27 23:53:28.233] [nas] [debug] Aborting SM procedure for PTI[1], PSI[1]
+[2026-11-27 23:53:28.908] [nas] [debug] Sending PDU Session Establishment Request
+[2026-11-27 23:53:28.908] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-27 23:53:28.911] [nas] [error] SM forwarding failure for message type[193] with cause[PAYLOAD_NOT_FORWARDED]
+[2026-11-27 23:53:28.911] [nas] [debug] Aborting SM procedure for PTI[1], PSI[1]
+[2026-11-27 23:53:29.110] [nas] [debug] Sending PDU Session Establishment Request
+[2026-11-27 23:53:29.110] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-27 23:53:29.112] [nas] [error] SM forwarding failure for message type[193] with cause[PAYLOAD_NOT_FORWARDED]
+[2026-11-27 23:53:29.112] [nas] [debug] Aborting SM procedure for PTI[1], PSI[1]

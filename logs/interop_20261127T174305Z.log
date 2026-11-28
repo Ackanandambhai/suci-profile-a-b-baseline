@@ -1,0 +1,24 @@
+{
+  "ueransim_commit": "4f45e18f80b0684f7d6e29f1fea0f579e9243d68",
+  "timestamp_utc": "2026-11-27T17:43:25.333996+00:00",
+  "count_per_profile": 1000,
+  "vector_match": {
+    "A": true,
+    "B": true
+  },
+  "random": {
+    "A": {
+      "ok": 1000,
+      "fail": 0
+    },
+    "B": {
+      "ok": 1000,
+      "fail": 0
+    }
+  },
+  "distinct_ephemeral_keys": {
+    "A": 1000,
+    "B": 1000
+  },
+  "passed": true
+}

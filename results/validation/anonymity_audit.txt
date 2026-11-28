@@ -1,0 +1,2 @@
+terms checked: 3 identity terms, 12 branding patterns, home-path pattern
+no findings

@@ -1,0 +1,28 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Third-party builds and sources (rebuilt by scripts/run_all.sh repositories / network-install)
+packages/*
+!packages/.gitkeep
+repositories/*
+!repositories/.gitkeep
+interop/build/
+
+# Home-network private keys (generated locally)
+keys/**/*.key
+keys/**/*.pub.json
+
+# Downloaded specifications (scripts/fetch_references.sh; SHA-256 in references/manifest.json)
+references/*.zip
+references/*.pdf
+references/*.txt
+references/ts33501/
+
+# Machine-specific backups and runtime state
+configs/open5gs/backups/
+logs/progress.json
+logs/lab/

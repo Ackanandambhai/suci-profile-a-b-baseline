@@ -1,0 +1,973 @@
+== network-analyze: start 2026-11-27T18:42:21Z
+profile  trials  registration_success_rate  authentication_success_rate  req_to_auth_request_ms_median  req_to_auth_request_ms_p95  req_to_registration_accept_ms_median  req_to_registration_accept_ms_p95  latency_ms_mean  latency_ms_median  latency_ms_sd  latency_ms_p95  nas_registration_request_octets  suci_ie_octets  scheme_output_octets  cross_check_success_rate
+      A      30                        1.0                          1.0                       4.254818                    4.641378                             14.305830                          14.861846       219.030817         219.461799       2.491974      222.109783                             65.0            55.0                  45.0                       1.0
+      B      30                        1.0                          1.0                       5.082369                    5.417705                             15.066504                          15.905726       218.951090         218.630075       2.130509      222.294140                             66.0            56.0                  46.0                       1.0
+                       metric  n_A  n_B  mean_A_ms  ci95_A_ms  median_A_ms  sd_A_ms  mean_B_ms  ci95_B_ms  median_B_ms  sd_B_ms  diff_median_ms  pct_diff_median_B_vs_A  welch_t  welch_p  mannwhitney_p  cliffs_delta
+       req_to_auth_request_ms   30   30     4.2846     0.0750       4.2548   0.2009     5.1000     0.0654       5.0824   0.1751          0.8276                 19.4497  16.7571   0.0000            0.0        1.0000
+req_to_registration_accept_ms   30   30    14.2830     0.1781      14.3058   0.4769    15.0214     0.2336      15.0665   0.6255          0.7607                  5.3172   5.1416   0.0000            0.0        0.6244
+      registration_latency_ms   30   30   219.0308     0.9305     219.4618   2.4920   218.9511     0.7955     218.6301   2.1305         -0.8317                 -0.3790  -0.1332   0.8945            0.9       -0.0200
+== network-analyze: done
+== audit: start 2026-11-27T18:42:30Z
+configs/open5gs/backups/20261127T181520Z/udm.yaml:3: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:3: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:15: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:15: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:18: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:18: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:21: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:21: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:24: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:24: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:27: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:27: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:30: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:30: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:170: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:170: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:171: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:171: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:174: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:174: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:189: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:189: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:190: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:190: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:191: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:191: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:194: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:194: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:195: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:195: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:208: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:208: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:209: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:209: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:211: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:211: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:214: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:214: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:215: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:215: identity term
+configs/open5gs/backups/20261127T181520Z/udm.yaml:216: absolute home path
+configs/open5gs/backups/20261127T181520Z/udm.yaml:216: identity term
+logs/lab/mongod.log:10: absolute home path
+logs/lab/mongod.log:10: identity term
+logs/lab/mongod.log:13: absolute home path
+logs/lab/mongod.log:13: identity term
+logs/lab/mongod.log:84: absolute home path
+logs/lab/mongod.log:84: identity term
+logs/laptop_install.log:24: branding pattern \bclaude\b
+logs/laptop_install.log:636: absolute home path
+logs/laptop_install.log:636: identity term
+logs/laptop_install.log:2640: absolute home path
+logs/laptop_install.log:2640: identity term
+logs/laptop_install.log:2641: absolute home path
+logs/laptop_install.log:2641: identity term
+logs/laptop_install.log:2642: absolute home path
+logs/laptop_install.log:2642: identity term
+logs/laptop_install.log:2644: absolute home path
+logs/laptop_install.log:2644: identity term
+logs/laptop_install2.log:14: absolute home path
+logs/laptop_install2.log:14: identity term
+logs/laptop_install2.log:15: absolute home path
+logs/laptop_install2.log:15: identity term
+logs/laptop_install2.log:277: absolute home path
+logs/laptop_install2.log:277: identity term
+logs/laptop_install2.log:278: absolute home path
+logs/laptop_install2.log:278: identity term
+logs/laptop_install2.log:279: absolute home path
+logs/laptop_install2.log:279: identity term
+logs/laptop_install2.log:280: absolute home path
+logs/laptop_install2.log:280: identity term
+logs/laptop_install2.log:344: absolute home path
+logs/laptop_install2.log:344: identity term
+logs/laptop_install2.log:348: absolute home path
+logs/laptop_install2.log:348: identity term
+logs/laptop_install2.log:457: absolute home path
+logs/laptop_install2.log:457: identity term
+logs/laptop_install2.log:458: absolute home path
+logs/laptop_install2.log:458: identity term
+logs/laptop_install2.log:459: absolute home path
+logs/laptop_install2.log:459: identity term
+logs/laptop_install2.log:460: absolute home path
+logs/laptop_install2.log:460: identity term
+logs/laptop_install2.log:461: absolute home path
+logs/laptop_install2.log:461: identity term
+logs/laptop_install2.log:462: absolute home path
+logs/laptop_install2.log:462: identity term
+logs/laptop_install2.log:463: absolute home path
+logs/laptop_install2.log:463: identity term
+logs/laptop_install2.log:481: absolute home path
+logs/laptop_install2.log:481: identity term
+logs/laptop_install2.log:484: absolute home path
+logs/laptop_install2.log:484: identity term
+logs/laptop_install2.log:5203: absolute home path
+logs/laptop_install2.log:5203: identity term
+logs/laptop_install2.log:5205: absolute home path
+logs/laptop_install2.log:5205: identity term
+logs/laptop_install2.log:5206: absolute home path
+logs/laptop_install2.log:5206: identity term
+logs/laptop_install2.log:5207: absolute home path
+logs/laptop_install2.log:5207: identity term
+logs/laptop_install2.log:5208: absolute home path
+logs/laptop_install2.log:5208: identity term
+logs/laptop_install2.log:5209: absolute home path
+logs/laptop_install2.log:5209: identity term
+logs/laptop_install2.log:5210: absolute home path
+logs/laptop_install2.log:5210: identity term
+logs/laptop_install2.log:5211: absolute home path
+logs/laptop_install2.log:5211: identity term
+logs/laptop_install2.log:5212: absolute home path
+logs/laptop_install2.log:5212: identity term
+logs/laptop_install2.log:5213: absolute home path
+logs/laptop_install2.log:5213: identity term
+logs/laptop_install2.log:5214: absolute home path
+logs/laptop_install2.log:5214: identity term
+logs/laptop_install2.log:5215: absolute home path
+logs/laptop_install2.log:5215: identity term
+logs/laptop_install2.log:5216: absolute home path
+logs/laptop_install2.log:5216: identity term
+logs/laptop_install2.log:5217: absolute home path
+logs/laptop_install2.log:5217: identity term
+logs/laptop_install2.log:5218: absolute home path
+logs/laptop_install2.log:5218: identity term
+logs/laptop_install2.log:5219: absolute home path
+logs/laptop_install2.log:5219: identity term
+logs/laptop_install2.log:5220: absolute home path
+logs/laptop_install2.log:5220: identity term
+logs/laptop_install2.log:5221: absolute home path
+logs/laptop_install2.log:5221: identity term
+logs/laptop_install2.log:5222: absolute home path
+logs/laptop_install2.log:5222: identity term
+logs/laptop_install2.log:5223: absolute home path
+logs/laptop_install2.log:5223: identity term
+logs/laptop_install2.log:5224: absolute home path
+logs/laptop_install2.log:5224: identity term
+logs/laptop_install2.log:5225: absolute home path
+logs/laptop_install2.log:5225: identity term
+logs/laptop_install2.log:5226: absolute home path
+logs/laptop_install2.log:5226: identity term
+logs/laptop_install2.log:5227: absolute home path
+logs/laptop_install2.log:5227: identity term
+logs/laptop_install2.log:5228: absolute home path
+logs/laptop_install2.log:5228: identity term
+logs/laptop_install2.log:5229: absolute home path
+logs/laptop_install2.log:5229: identity term
+logs/laptop_install2.log:5230: absolute home path
+logs/laptop_install2.log:5230: identity term
+logs/laptop_install2.log:5231: absolute home path
+logs/laptop_install2.log:5231: identity term
+logs/laptop_install2.log:5232: absolute home path
+logs/laptop_install2.log:5232: identity term
+logs/laptop_install2.log:5233: absolute home path
+logs/laptop_install2.log:5233: identity term
+logs/laptop_install2.log:5234: absolute home path
+logs/laptop_install2.log:5234: identity term
+logs/laptop_install2.log:5235: absolute home path
+logs/laptop_install2.log:5235: identity term
+logs/laptop_install2.log:5236: absolute home path
+logs/laptop_install2.log:5236: identity term
+logs/laptop_install2.log:5237: absolute home path
+logs/laptop_install2.log:5237: identity term
+logs/laptop_install2.log:5238: absolute home path
+logs/laptop_install2.log:5238: identity term
+logs/laptop_install2.log:5239: absolute home path
+logs/laptop_install2.log:5239: identity term
+logs/laptop_install2.log:5240: absolute home path
+logs/laptop_install2.log:5240: identity term
+logs/laptop_install2.log:5241: absolute home path
+logs/laptop_install2.log:5241: identity term
+logs/laptop_install2.log:5242: absolute home path
+logs/laptop_install2.log:5242: identity term
+logs/laptop_install2.log:5243: absolute home path
+logs/laptop_install2.log:5243: identity term
+logs/laptop_install2.log:5244: absolute home path
+logs/laptop_install2.log:5244: identity term
+logs/laptop_install2.log:5245: absolute home path
+logs/laptop_install2.log:5245: identity term
+logs/laptop_install2.log:5246: absolute home path
+logs/laptop_install2.log:5246: identity term
+logs/laptop_install2.log:5247: absolute home path
+logs/laptop_install2.log:5247: identity term
+logs/laptop_install2.log:5248: absolute home path
+logs/laptop_install2.log:5248: identity term
+logs/laptop_install2.log:5249: absolute home path
+logs/laptop_install2.log:5249: identity term
+logs/laptop_install2.log:5250: absolute home path
+logs/laptop_install2.log:5250: identity term
+logs/laptop_install2.log:5251: absolute home path
+logs/laptop_install2.log:5251: identity term
+logs/laptop_install2.log:5252: absolute home path
+logs/laptop_install2.log:5252: identity term
+logs/laptop_install2.log:5253: absolute home path
+logs/laptop_install2.log:5253: identity term
+logs/laptop_install2.log:5254: absolute home path
+logs/laptop_install2.log:5254: identity term
+logs/laptop_install2.log:5255: absolute home path
+logs/laptop_install2.log:5255: identity term
+logs/laptop_install2.log:5256: absolute home path
+logs/laptop_install2.log:5256: identity term
+logs/laptop_install2.log:5257: absolute home path
+logs/laptop_install2.log:5257: identity term
+logs/laptop_install2.log:5258: absolute home path
+logs/laptop_install2.log:5258: identity term
+logs/laptop_install2.log:5259: absolute home path
+logs/laptop_install2.log:5259: identity term
+logs/laptop_install2.log:5260: absolute home path
+logs/laptop_install2.log:5260: identity term
+logs/laptop_install2.log:5261: absolute home path
+logs/laptop_install2.log:5261: identity term
+logs/laptop_install2.log:5262: absolute home path
+logs/laptop_install2.log:5262: identity term
+logs/laptop_install2.log:5263: absolute home path
+logs/laptop_install2.log:5263: identity term
+logs/laptop_install2.log:5264: absolute home path
+logs/laptop_install2.log:5264: identity term
+logs/laptop_install2.log:5265: absolute home path
+logs/laptop_install2.log:5265: identity term
+logs/laptop_install2.log:5266: absolute home path
+logs/laptop_install2.log:5266: identity term
+logs/laptop_install2.log:5267: absolute home path
+logs/laptop_install2.log:5267: identity term
+logs/laptop_install2.log:5268: absolute home path
+logs/laptop_install2.log:5268: identity term
+logs/laptop_install2.log:5269: absolute home path
+logs/laptop_install2.log:5269: identity term
+logs/laptop_install2.log:5270: absolute home path
+logs/laptop_install2.log:5270: identity term
+logs/laptop_install2.log:5271: absolute home path
+logs/laptop_install2.log:5271: identity term
+logs/laptop_install2.log:5272: absolute home path
+logs/laptop_install2.log:5272: identity term
+logs/laptop_install2.log:5273: absolute home path
+logs/laptop_install2.log:5273: identity term
+logs/laptop_install2.log:5274: absolute home path
+logs/laptop_install2.log:5274: identity term
+logs/laptop_install2.log:5275: absolute home path
+logs/laptop_install2.log:5275: identity term
+logs/laptop_install2.log:5276: absolute home path
+logs/laptop_install2.log:5276: identity term
+logs/laptop_install2.log:5277: absolute home path
+logs/laptop_install2.log:5277: identity term
+logs/laptop_install2.log:5278: absolute home path
+logs/laptop_install2.log:5278: identity term
+logs/laptop_install2.log:5279: absolute home path
+logs/laptop_install2.log:5279: identity term
+logs/laptop_install2.log:5280: absolute home path
+logs/laptop_install2.log:5280: identity term
+logs/laptop_install2.log:5281: absolute home path
+logs/laptop_install2.log:5281: identity term
+logs/laptop_install2.log:5282: absolute home path
+logs/laptop_install2.log:5282: identity term
+logs/laptop_install2.log:5283: absolute home path
+logs/laptop_install2.log:5283: identity term
+logs/laptop_install2.log:5284: absolute home path
+logs/laptop_install2.log:5284: identity term
+logs/laptop_install2.log:5285: absolute home path
+logs/laptop_install2.log:5285: identity term
+logs/laptop_install2.log:5286: absolute home path
+logs/laptop_install2.log:5286: identity term
+logs/laptop_install2.log:5287: absolute home path
+logs/laptop_install2.log:5287: identity term
+logs/laptop_install2.log:5288: absolute home path
+logs/laptop_install2.log:5288: identity term
+logs/laptop_install2.log:5289: absolute home path
+logs/laptop_install2.log:5289: identity term
+logs/laptop_install2.log:5290: absolute home path
+logs/laptop_install2.log:5290: identity term
+logs/laptop_install2.log:5291: absolute home path
+logs/laptop_install2.log:5291: identity term
+logs/laptop_install2.log:5292: absolute home path
+logs/laptop_install2.log:5292: identity term
+logs/laptop_install2.log:5293: absolute home path
+logs/laptop_install2.log:5293: identity term
+logs/laptop_install2.log:5294: absolute home path
+logs/laptop_install2.log:5294: identity term
+logs/laptop_install2.log:5295: absolute home path
+logs/laptop_install2.log:5295: identity term
+logs/laptop_install2.log:5296: absolute home path
+logs/laptop_install2.log:5296: identity term
+logs/laptop_install2.log:5297: absolute home path
+logs/laptop_install2.log:5297: identity term
+logs/laptop_install2.log:5298: absolute home path
+logs/laptop_install2.log:5298: identity term
+logs/laptop_install2.log:5299: absolute home path
+logs/laptop_install2.log:5299: identity term
+logs/laptop_install2.log:5300: absolute home path
+logs/laptop_install2.log:5300: identity term
+logs/laptop_install2.log:5301: absolute home path
+logs/laptop_install2.log:5301: identity term
+logs/laptop_install2.log:5302: absolute home path
+logs/laptop_install2.log:5302: identity term
+logs/laptop_install2.log:5303: absolute home path
+logs/laptop_install2.log:5303: identity term
+logs/laptop_install2.log:5304: absolute home path
+logs/laptop_install2.log:5304: identity term
+logs/laptop_install2.log:5305: absolute home path
+logs/laptop_install2.log:5305: identity term
+logs/laptop_install2.log:5306: absolute home path
+logs/laptop_install2.log:5306: identity term
+logs/laptop_install2.log:5307: absolute home path
+logs/laptop_install2.log:5307: identity term
+logs/laptop_install2.log:5308: absolute home path
+logs/laptop_install2.log:5308: identity term
+logs/laptop_install2.log:5309: absolute home path
+logs/laptop_install2.log:5309: identity term
+logs/laptop_install2.log:5310: absolute home path
+logs/laptop_install2.log:5310: identity term
+logs/laptop_install2.log:5311: absolute home path
+logs/laptop_install2.log:5311: identity term
+logs/laptop_install2.log:5312: absolute home path
+logs/laptop_install2.log:5312: identity term
+logs/laptop_install2.log:5313: absolute home path
+logs/laptop_install2.log:5313: identity term
+logs/laptop_install2.log:5314: absolute home path
+logs/laptop_install2.log:5314: identity term
+logs/laptop_install2.log:5315: absolute home path
+logs/laptop_install2.log:5315: identity term
+logs/laptop_install2.log:5316: absolute home path
+logs/laptop_install2.log:5316: identity term
+logs/laptop_install2.log:5317: absolute home path
+logs/laptop_install2.log:5317: identity term
+logs/laptop_install2.log:5318: absolute home path
+logs/laptop_install2.log:5318: identity term
+logs/laptop_install2.log:5319: absolute home path
+logs/laptop_install2.log:5319: identity term
+logs/laptop_install2.log:5320: absolute home path
+logs/laptop_install2.log:5320: identity term
+logs/laptop_install2.log:5321: absolute home path
+logs/laptop_install2.log:5321: identity term
+logs/laptop_install2.log:5322: absolute home path
+logs/laptop_install2.log:5322: identity term
+logs/laptop_install2.log:5323: absolute home path
+logs/laptop_install2.log:5323: identity term
+logs/laptop_install2.log:5324: absolute home path
+logs/laptop_install2.log:5324: identity term
+logs/laptop_install2.log:5325: absolute home path
+logs/laptop_install2.log:5325: identity term
+logs/laptop_install2.log:5326: absolute home path
+logs/laptop_install2.log:5326: identity term
+logs/laptop_install2.log:5327: absolute home path
+logs/laptop_install2.log:5327: identity term
+logs/laptop_install2.log:5328: absolute home path
+logs/laptop_install2.log:5328: identity term
+logs/laptop_install2.log:5329: absolute home path
+logs/laptop_install2.log:5329: identity term
+logs/laptop_install2.log:5330: absolute home path
+logs/laptop_install2.log:5330: identity term
+logs/laptop_install2.log:5331: absolute home path
+logs/laptop_install2.log:5331: identity term
+logs/laptop_install2.log:5332: absolute home path
+logs/laptop_install2.log:5332: identity term
+logs/laptop_install2.log:5333: absolute home path
+logs/laptop_install2.log:5333: identity term
+logs/laptop_install2.log:5334: absolute home path
+logs/laptop_install2.log:5334: identity term
+logs/laptop_install2.log:5335: absolute home path
+logs/laptop_install2.log:5335: identity term
+logs/laptop_install2.log:5336: absolute home path
+logs/laptop_install2.log:5336: identity term
+logs/laptop_install2.log:5337: absolute home path
+logs/laptop_install2.log:5337: identity term
+logs/laptop_install2.log:5338: absolute home path
+logs/laptop_install2.log:5338: identity term
+logs/laptop_install2.log:5339: absolute home path
+logs/laptop_install2.log:5339: identity term
+logs/laptop_install2.log:5340: absolute home path
+logs/laptop_install2.log:5340: identity term
+logs/laptop_install2.log:5341: absolute home path
+logs/laptop_install2.log:5341: identity term
+logs/laptop_install2.log:5342: absolute home path
+logs/laptop_install2.log:5342: identity term
+logs/laptop_install2.log:5343: absolute home path
+logs/laptop_install2.log:5343: identity term
+logs/laptop_install2.log:5344: absolute home path
+logs/laptop_install2.log:5344: identity term
+logs/laptop_install2.log:5345: absolute home path
+logs/laptop_install2.log:5345: identity term
+logs/laptop_install2.log:5346: absolute home path
+logs/laptop_install2.log:5346: identity term
+logs/laptop_install2.log:5347: absolute home path
+logs/laptop_install2.log:5347: identity term
+logs/laptop_install2.log:5348: absolute home path
+logs/laptop_install2.log:5348: identity term
+logs/laptop_install2.log:5349: absolute home path
+logs/laptop_install2.log:5349: identity term
+logs/laptop_install2.log:5350: absolute home path
+logs/laptop_install2.log:5350: identity term
+logs/laptop_install2.log:5351: absolute home path
+logs/laptop_install2.log:5351: identity term
+logs/laptop_install2.log:5352: absolute home path
+logs/laptop_install2.log:5352: identity term
+logs/laptop_install2.log:5353: absolute home path
+logs/laptop_install2.log:5353: identity term
+logs/laptop_install2.log:5354: absolute home path
+logs/laptop_install2.log:5354: identity term
+logs/laptop_install2.log:5355: absolute home path
+logs/laptop_install2.log:5355: identity term
+logs/laptop_install2.log:5356: absolute home path
+logs/laptop_install2.log:5356: identity term
+logs/laptop_install2.log:5357: absolute home path
+logs/laptop_install2.log:5357: identity term
+logs/laptop_install2.log:5358: absolute home path
+logs/laptop_install2.log:5358: identity term
+logs/laptop_install2.log:5359: absolute home path
+logs/laptop_install2.log:5359: identity term
+logs/laptop_install2.log:5360: absolute home path
+logs/laptop_install2.log:5360: identity term
+logs/laptop_install2.log:5361: absolute home path
+logs/laptop_install2.log:5361: identity term
+logs/laptop_install2.log:5362: absolute home path
+logs/laptop_install2.log:5362: identity term
+logs/laptop_install2.log:5363: absolute home path
+logs/laptop_install2.log:5363: identity term
+logs/laptop_install2.log:5364: absolute home path
+logs/laptop_install2.log:5364: identity term
+logs/laptop_install2.log:5365: absolute home path
+logs/laptop_install2.log:5365: identity term
+logs/laptop_install2.log:5366: absolute home path
+logs/laptop_install2.log:5366: identity term
+logs/laptop_install2.log:5367: absolute home path
+logs/laptop_install2.log:5367: identity term
+logs/laptop_install2.log:5368: absolute home path
+logs/laptop_install2.log:5368: identity term
+logs/laptop_install2.log:5369: absolute home path
+logs/laptop_install2.log:5369: identity term
+logs/laptop_install2.log:5370: absolute home path
+logs/laptop_install2.log:5370: identity term
+logs/laptop_install2.log:5371: absolute home path
+logs/laptop_install2.log:5371: identity term
+logs/laptop_install2.log:5372: absolute home path
+logs/laptop_install2.log:5372: identity term
+logs/laptop_install2.log:5373: absolute home path
+logs/laptop_install2.log:5373: identity term
+logs/laptop_install2.log:5374: absolute home path
+logs/laptop_install2.log:5374: identity term
+logs/laptop_install2.log:5375: absolute home path
+logs/laptop_install2.log:5375: identity term
+logs/laptop_install2.log:5376: absolute home path
+logs/laptop_install2.log:5376: identity term
+logs/laptop_install2.log:5377: absolute home path
+logs/laptop_install2.log:5377: identity term
+logs/laptop_install2.log:5378: absolute home path
+logs/laptop_install2.log:5378: identity term
+logs/laptop_install2.log:5379: absolute home path
+logs/laptop_install2.log:5379: identity term
+logs/laptop_install2.log:5380: absolute home path
+logs/laptop_install2.log:5380: identity term
+logs/laptop_install2.log:5381: absolute home path
+logs/laptop_install2.log:5381: identity term
+logs/laptop_install2.log:5382: absolute home path
+logs/laptop_install2.log:5382: identity term
+logs/laptop_install2.log:5383: absolute home path
+logs/laptop_install2.log:5383: identity term
+logs/laptop_install2.log:5384: absolute home path
+logs/laptop_install2.log:5384: identity term
+logs/laptop_install2.log:5385: absolute home path
+logs/laptop_install2.log:5385: identity term
+logs/laptop_install2.log:5386: absolute home path
+logs/laptop_install2.log:5386: identity term
+logs/laptop_install2.log:5387: absolute home path
+logs/laptop_install2.log:5387: identity term
+logs/laptop_install2.log:5388: absolute home path
+logs/laptop_install2.log:5388: identity term
+logs/laptop_install2.log:5389: absolute home path
+logs/laptop_install2.log:5389: identity term
+logs/laptop_install2.log:5390: absolute home path
+logs/laptop_install2.log:5390: identity term
+logs/laptop_install2.log:5391: absolute home path
+logs/laptop_install2.log:5391: identity term
+logs/laptop_install2.log:5392: absolute home path
+logs/laptop_install2.log:5392: identity term
+logs/laptop_install2.log:5393: absolute home path
+logs/laptop_install2.log:5393: identity term
+logs/laptop_install2.log:5394: absolute home path
+logs/laptop_install2.log:5394: identity term
+logs/laptop_install2.log:5395: absolute home path
+logs/laptop_install2.log:5395: identity term
+logs/laptop_install2.log:5396: absolute home path
+logs/laptop_install2.log:5396: identity term
+logs/laptop_install2.log:5397: absolute home path
+logs/laptop_install2.log:5397: identity term
+logs/laptop_install2.log:5398: absolute home path
+logs/laptop_install2.log:5398: identity term
+logs/laptop_install2.log:5399: absolute home path
+logs/laptop_install2.log:5399: identity term
+logs/laptop_install2.log:5400: absolute home path
+logs/laptop_install2.log:5400: identity term
+logs/laptop_install2.log:5401: absolute home path
+logs/laptop_install2.log:5401: identity term
+logs/laptop_install2.log:5402: absolute home path
+logs/laptop_install2.log:5402: identity term
+logs/laptop_install2.log:5403: absolute home path
+logs/laptop_install2.log:5403: identity term
+logs/laptop_install2.log:5404: absolute home path
+logs/laptop_install2.log:5404: identity term
+logs/laptop_install2.log:5405: absolute home path
+logs/laptop_install2.log:5405: identity term
+logs/laptop_install2.log:5428: absolute home path
+logs/laptop_install2.log:5428: identity term
+logs/laptop_net_test.log:3: absolute home path
+logs/laptop_net_test.log:3: identity term
+logs/laptop_net_test.log:5: absolute home path
+logs/laptop_net_test.log:5: identity term
+logs/network-install_20261127T175636Z.log:23: branding pattern \bclaude\b
+logs/network-install_20261127T175636Z.log:635: absolute home path
+logs/network-install_20261127T175636Z.log:635: identity term
+logs/network-install_20261127T175636Z.log:2639: absolute home path
+logs/network-install_20261127T175636Z.log:2639: identity term
+logs/network-install_20261127T175636Z.log:2640: absolute home path
+logs/network-install_20261127T175636Z.log:2640: identity term
+logs/network-install_20261127T175636Z.log:2641: absolute home path
+logs/network-install_20261127T175636Z.log:2641: identity term
+logs/network-install_20261127T175636Z.log:2643: absolute home path
+logs/network-install_20261127T175636Z.log:2643: identity term
+logs/network-install_20261127T180746Z.log:13: absolute home path
+logs/network-install_20261127T180746Z.log:13: identity term
+logs/network-install_20261127T180746Z.log:14: absolute home path
+logs/network-install_20261127T180746Z.log:14: identity term
+logs/network-install_20261127T180746Z.log:276: absolute home path
+logs/network-install_20261127T180746Z.log:276: identity term
+logs/network-install_20261127T180746Z.log:277: absolute home path
+logs/network-install_20261127T180746Z.log:277: identity term
+logs/network-install_20261127T180746Z.log:278: absolute home path
+logs/network-install_20261127T180746Z.log:278: identity term
+logs/network-install_20261127T180746Z.log:279: absolute home path
+logs/network-install_20261127T180746Z.log:279: identity term
+logs/network-install_20261127T180746Z.log:343: absolute home path
+logs/network-install_20261127T180746Z.log:343: identity term
+logs/network-install_20261127T180746Z.log:347: absolute home path
+logs/network-install_20261127T180746Z.log:347: identity term
+logs/network-install_20261127T180746Z.log:456: absolute home path
+logs/network-install_20261127T180746Z.log:456: identity term
+logs/network-install_20261127T180746Z.log:457: absolute home path
+logs/network-install_20261127T180746Z.log:457: identity term
+logs/network-install_20261127T180746Z.log:458: absolute home path
+logs/network-install_20261127T180746Z.log:458: identity term
+logs/network-install_20261127T180746Z.log:459: absolute home path
+logs/network-install_20261127T180746Z.log:459: identity term
+logs/network-install_20261127T180746Z.log:460: absolute home path
+logs/network-install_20261127T180746Z.log:460: identity term
+logs/network-install_20261127T180746Z.log:461: absolute home path
+logs/network-install_20261127T180746Z.log:461: identity term
+logs/network-install_20261127T180746Z.log:462: absolute home path
+logs/network-install_20261127T180746Z.log:462: identity term
+logs/network-install_20261127T180746Z.log:480: absolute home path
+logs/network-install_20261127T180746Z.log:480: identity term
+logs/network-install_20261127T180746Z.log:483: absolute home path
+logs/network-install_20261127T180746Z.log:483: identity term
+logs/network-install_20261127T180746Z.log:5202: absolute home path
+logs/network-install_20261127T180746Z.log:5202: identity term
+logs/network-install_20261127T180746Z.log:5204: absolute home path
+logs/network-install_20261127T180746Z.log:5204: identity term
+logs/network-install_20261127T180746Z.log:5205: absolute home path
+logs/network-install_20261127T180746Z.log:5205: identity term
+logs/network-install_20261127T180746Z.log:5206: absolute home path
+logs/network-install_20261127T180746Z.log:5206: identity term
+logs/network-install_20261127T180746Z.log:5207: absolute home path
+logs/network-install_20261127T180746Z.log:5207: identity term
+logs/network-install_20261127T180746Z.log:5208: absolute home path
+logs/network-install_20261127T180746Z.log:5208: identity term
+logs/network-install_20261127T180746Z.log:5209: absolute home path
+logs/network-install_20261127T180746Z.log:5209: identity term
+logs/network-install_20261127T180746Z.log:5210: absolute home path
+logs/network-install_20261127T180746Z.log:5210: identity term
+logs/network-install_20261127T180746Z.log:5211: absolute home path
+logs/network-install_20261127T180746Z.log:5211: identity term
+logs/network-install_20261127T180746Z.log:5212: absolute home path
+logs/network-install_20261127T180746Z.log:5212: identity term
+logs/network-install_20261127T180746Z.log:5213: absolute home path
+logs/network-install_20261127T180746Z.log:5213: identity term
+logs/network-install_20261127T180746Z.log:5214: absolute home path
+logs/network-install_20261127T180746Z.log:5214: identity term
+logs/network-install_20261127T180746Z.log:5215: absolute home path
+logs/network-install_20261127T180746Z.log:5215: identity term
+logs/network-install_20261127T180746Z.log:5216: absolute home path
+logs/network-install_20261127T180746Z.log:5216: identity term
+logs/network-install_20261127T180746Z.log:5217: absolute home path
+logs/network-install_20261127T180746Z.log:5217: identity term
+logs/network-install_20261127T180746Z.log:5218: absolute home path
+logs/network-install_20261127T180746Z.log:5218: identity term
+logs/network-install_20261127T180746Z.log:5219: absolute home path
+logs/network-install_20261127T180746Z.log:5219: identity term
+logs/network-install_20261127T180746Z.log:5220: absolute home path
+logs/network-install_20261127T180746Z.log:5220: identity term
+logs/network-install_20261127T180746Z.log:5221: absolute home path
+logs/network-install_20261127T180746Z.log:5221: identity term
+logs/network-install_20261127T180746Z.log:5222: absolute home path
+logs/network-install_20261127T180746Z.log:5222: identity term
+logs/network-install_20261127T180746Z.log:5223: absolute home path
+logs/network-install_20261127T180746Z.log:5223: identity term
+logs/network-install_20261127T180746Z.log:5224: absolute home path
+logs/network-install_20261127T180746Z.log:5224: identity term
+logs/network-install_20261127T180746Z.log:5225: absolute home path
+logs/network-install_20261127T180746Z.log:5225: identity term
+logs/network-install_20261127T180746Z.log:5226: absolute home path
+logs/network-install_20261127T180746Z.log:5226: identity term
+logs/network-install_20261127T180746Z.log:5227: absolute home path
+logs/network-install_20261127T180746Z.log:5227: identity term
+logs/network-install_20261127T180746Z.log:5228: absolute home path
+logs/network-install_20261127T180746Z.log:5228: identity term
+logs/network-install_20261127T180746Z.log:5229: absolute home path
+logs/network-install_20261127T180746Z.log:5229: identity term
+logs/network-install_20261127T180746Z.log:5230: absolute home path
+logs/network-install_20261127T180746Z.log:5230: identity term
+logs/network-install_20261127T180746Z.log:5231: absolute home path
+logs/network-install_20261127T180746Z.log:5231: identity term
+logs/network-install_20261127T180746Z.log:5232: absolute home path
+logs/network-install_20261127T180746Z.log:5232: identity term
+logs/network-install_20261127T180746Z.log:5233: absolute home path
+logs/network-install_20261127T180746Z.log:5233: identity term
+logs/network-install_20261127T180746Z.log:5234: absolute home path
+logs/network-install_20261127T180746Z.log:5234: identity term
+logs/network-install_20261127T180746Z.log:5235: absolute home path
+logs/network-install_20261127T180746Z.log:5235: identity term
+logs/network-install_20261127T180746Z.log:5236: absolute home path
+logs/network-install_20261127T180746Z.log:5236: identity term
+logs/network-install_20261127T180746Z.log:5237: absolute home path
+logs/network-install_20261127T180746Z.log:5237: identity term
+logs/network-install_20261127T180746Z.log:5238: absolute home path
+logs/network-install_20261127T180746Z.log:5238: identity term
+logs/network-install_20261127T180746Z.log:5239: absolute home path
+logs/network-install_20261127T180746Z.log:5239: identity term
+logs/network-install_20261127T180746Z.log:5240: absolute home path
+logs/network-install_20261127T180746Z.log:5240: identity term
+logs/network-install_20261127T180746Z.log:5241: absolute home path
+logs/network-install_20261127T180746Z.log:5241: identity term
+logs/network-install_20261127T180746Z.log:5242: absolute home path
+logs/network-install_20261127T180746Z.log:5242: identity term
+logs/network-install_20261127T180746Z.log:5243: absolute home path
+logs/network-install_20261127T180746Z.log:5243: identity term
+logs/network-install_20261127T180746Z.log:5244: absolute home path
+logs/network-install_20261127T180746Z.log:5244: identity term
+logs/network-install_20261127T180746Z.log:5245: absolute home path
+logs/network-install_20261127T180746Z.log:5245: identity term
+logs/network-install_20261127T180746Z.log:5246: absolute home path
+logs/network-install_20261127T180746Z.log:5246: identity term
+logs/network-install_20261127T180746Z.log:5247: absolute home path
+logs/network-install_20261127T180746Z.log:5247: identity term
+logs/network-install_20261127T180746Z.log:5248: absolute home path
+logs/network-install_20261127T180746Z.log:5248: identity term
+logs/network-install_20261127T180746Z.log:5249: absolute home path
+logs/network-install_20261127T180746Z.log:5249: identity term
+logs/network-install_20261127T180746Z.log:5250: absolute home path
+logs/network-install_20261127T180746Z.log:5250: identity term
+logs/network-install_20261127T180746Z.log:5251: absolute home path
+logs/network-install_20261127T180746Z.log:5251: identity term
+logs/network-install_20261127T180746Z.log:5252: absolute home path
+logs/network-install_20261127T180746Z.log:5252: identity term
+logs/network-install_20261127T180746Z.log:5253: absolute home path
+logs/network-install_20261127T180746Z.log:5253: identity term
+logs/network-install_20261127T180746Z.log:5254: absolute home path
+logs/network-install_20261127T180746Z.log:5254: identity term
+logs/network-install_20261127T180746Z.log:5255: absolute home path
+logs/network-install_20261127T180746Z.log:5255: identity term
+logs/network-install_20261127T180746Z.log:5256: absolute home path
+logs/network-install_20261127T180746Z.log:5256: identity term
+logs/network-install_20261127T180746Z.log:5257: absolute home path
+logs/network-install_20261127T180746Z.log:5257: identity term
+logs/network-install_20261127T180746Z.log:5258: absolute home path
+logs/network-install_20261127T180746Z.log:5258: identity term
+logs/network-install_20261127T180746Z.log:5259: absolute home path
+logs/network-install_20261127T180746Z.log:5259: identity term
+logs/network-install_20261127T180746Z.log:5260: absolute home path
+logs/network-install_20261127T180746Z.log:5260: identity term
+logs/network-install_20261127T180746Z.log:5261: absolute home path
+logs/network-install_20261127T180746Z.log:5261: identity term
+logs/network-install_20261127T180746Z.log:5262: absolute home path
+logs/network-install_20261127T180746Z.log:5262: identity term
+logs/network-install_20261127T180746Z.log:5263: absolute home path
+logs/network-install_20261127T180746Z.log:5263: identity term
+logs/network-install_20261127T180746Z.log:5264: absolute home path
+logs/network-install_20261127T180746Z.log:5264: identity term
+logs/network-install_20261127T180746Z.log:5265: absolute home path
+logs/network-install_20261127T180746Z.log:5265: identity term
+logs/network-install_20261127T180746Z.log:5266: absolute home path
+logs/network-install_20261127T180746Z.log:5266: identity term
+logs/network-install_20261127T180746Z.log:5267: absolute home path
+logs/network-install_20261127T180746Z.log:5267: identity term
+logs/network-install_20261127T180746Z.log:5268: absolute home path
+logs/network-install_20261127T180746Z.log:5268: identity term
+logs/network-install_20261127T180746Z.log:5269: absolute home path
+logs/network-install_20261127T180746Z.log:5269: identity term
+logs/network-install_20261127T180746Z.log:5270: absolute home path
+logs/network-install_20261127T180746Z.log:5270: identity term
+logs/network-install_20261127T180746Z.log:5271: absolute home path
+logs/network-install_20261127T180746Z.log:5271: identity term
+logs/network-install_20261127T180746Z.log:5272: absolute home path
+logs/network-install_20261127T180746Z.log:5272: identity term
+logs/network-install_20261127T180746Z.log:5273: absolute home path
+logs/network-install_20261127T180746Z.log:5273: identity term
+logs/network-install_20261127T180746Z.log:5274: absolute home path
+logs/network-install_20261127T180746Z.log:5274: identity term
+logs/network-install_20261127T180746Z.log:5275: absolute home path
+logs/network-install_20261127T180746Z.log:5275: identity term
+logs/network-install_20261127T180746Z.log:5276: absolute home path
+logs/network-install_20261127T180746Z.log:5276: identity term
+logs/network-install_20261127T180746Z.log:5277: absolute home path
+logs/network-install_20261127T180746Z.log:5277: identity term
+logs/network-install_20261127T180746Z.log:5278: absolute home path
+logs/network-install_20261127T180746Z.log:5278: identity term
+logs/network-install_20261127T180746Z.log:5279: absolute home path
+logs/network-install_20261127T180746Z.log:5279: identity term
+logs/network-install_20261127T180746Z.log:5280: absolute home path
+logs/network-install_20261127T180746Z.log:5280: identity term
+logs/network-install_20261127T180746Z.log:5281: absolute home path
+logs/network-install_20261127T180746Z.log:5281: identity term
+logs/network-install_20261127T180746Z.log:5282: absolute home path
+logs/network-install_20261127T180746Z.log:5282: identity term
+logs/network-install_20261127T180746Z.log:5283: absolute home path
+logs/network-install_20261127T180746Z.log:5283: identity term
+logs/network-install_20261127T180746Z.log:5284: absolute home path
+logs/network-install_20261127T180746Z.log:5284: identity term
+logs/network-install_20261127T180746Z.log:5285: absolute home path
+logs/network-install_20261127T180746Z.log:5285: identity term
+logs/network-install_20261127T180746Z.log:5286: absolute home path
+logs/network-install_20261127T180746Z.log:5286: identity term
+logs/network-install_20261127T180746Z.log:5287: absolute home path
+logs/network-install_20261127T180746Z.log:5287: identity term
+logs/network-install_20261127T180746Z.log:5288: absolute home path
+logs/network-install_20261127T180746Z.log:5288: identity term
+logs/network-install_20261127T180746Z.log:5289: absolute home path
+logs/network-install_20261127T180746Z.log:5289: identity term
+logs/network-install_20261127T180746Z.log:5290: absolute home path
+logs/network-install_20261127T180746Z.log:5290: identity term
+logs/network-install_20261127T180746Z.log:5291: absolute home path
+logs/network-install_20261127T180746Z.log:5291: identity term
+logs/network-install_20261127T180746Z.log:5292: absolute home path
+logs/network-install_20261127T180746Z.log:5292: identity term
+logs/network-install_20261127T180746Z.log:5293: absolute home path
+logs/network-install_20261127T180746Z.log:5293: identity term
+logs/network-install_20261127T180746Z.log:5294: absolute home path
+logs/network-install_20261127T180746Z.log:5294: identity term
+logs/network-install_20261127T180746Z.log:5295: absolute home path
+logs/network-install_20261127T180746Z.log:5295: identity term
+logs/network-install_20261127T180746Z.log:5296: absolute home path
+logs/network-install_20261127T180746Z.log:5296: identity term
+logs/network-install_20261127T180746Z.log:5297: absolute home path
+logs/network-install_20261127T180746Z.log:5297: identity term
+logs/network-install_20261127T180746Z.log:5298: absolute home path
+logs/network-install_20261127T180746Z.log:5298: identity term
+logs/network-install_20261127T180746Z.log:5299: absolute home path
+logs/network-install_20261127T180746Z.log:5299: identity term
+logs/network-install_20261127T180746Z.log:5300: absolute home path
+logs/network-install_20261127T180746Z.log:5300: identity term
+logs/network-install_20261127T180746Z.log:5301: absolute home path
+logs/network-install_20261127T180746Z.log:5301: identity term
+logs/network-install_20261127T180746Z.log:5302: absolute home path
+logs/network-install_20261127T180746Z.log:5302: identity term
+logs/network-install_20261127T180746Z.log:5303: absolute home path
+logs/network-install_20261127T180746Z.log:5303: identity term
+logs/network-install_20261127T180746Z.log:5304: absolute home path
+logs/network-install_20261127T180746Z.log:5304: identity term
+logs/network-install_20261127T180746Z.log:5305: absolute home path
+logs/network-install_20261127T180746Z.log:5305: identity term
+logs/network-install_20261127T180746Z.log:5306: absolute home path
+logs/network-install_20261127T180746Z.log:5306: identity term
+logs/network-install_20261127T180746Z.log:5307: absolute home path
+logs/network-install_20261127T180746Z.log:5307: identity term
+logs/network-install_20261127T180746Z.log:5308: absolute home path
+logs/network-install_20261127T180746Z.log:5308: identity term
+logs/network-install_20261127T180746Z.log:5309: absolute home path
+logs/network-install_20261127T180746Z.log:5309: identity term
+logs/network-install_20261127T180746Z.log:5310: absolute home path
+logs/network-install_20261127T180746Z.log:5310: identity term
+logs/network-install_20261127T180746Z.log:5311: absolute home path
+logs/network-install_20261127T180746Z.log:5311: identity term
+logs/network-install_20261127T180746Z.log:5312: absolute home path
+logs/network-install_20261127T180746Z.log:5312: identity term
+logs/network-install_20261127T180746Z.log:5313: absolute home path
+logs/network-install_20261127T180746Z.log:5313: identity term
+logs/network-install_20261127T180746Z.log:5314: absolute home path
+logs/network-install_20261127T180746Z.log:5314: identity term
+logs/network-install_20261127T180746Z.log:5315: absolute home path
+logs/network-install_20261127T180746Z.log:5315: identity term
+logs/network-install_20261127T180746Z.log:5316: absolute home path
+logs/network-install_20261127T180746Z.log:5316: identity term
+logs/network-install_20261127T180746Z.log:5317: absolute home path
+logs/network-install_20261127T180746Z.log:5317: identity term
+logs/network-install_20261127T180746Z.log:5318: absolute home path
+logs/network-install_20261127T180746Z.log:5318: identity term
+logs/network-install_20261127T180746Z.log:5319: absolute home path
+logs/network-install_20261127T180746Z.log:5319: identity term
+logs/network-install_20261127T180746Z.log:5320: absolute home path
+logs/network-install_20261127T180746Z.log:5320: identity term
+logs/network-install_20261127T180746Z.log:5321: absolute home path
+logs/network-install_20261127T180746Z.log:5321: identity term
+logs/network-install_20261127T180746Z.log:5322: absolute home path
+logs/network-install_20261127T180746Z.log:5322: identity term
+logs/network-install_20261127T180746Z.log:5323: absolute home path
+logs/network-install_20261127T180746Z.log:5323: identity term
+logs/network-install_20261127T180746Z.log:5324: absolute home path
+logs/network-install_20261127T180746Z.log:5324: identity term
+logs/network-install_20261127T180746Z.log:5325: absolute home path
+logs/network-install_20261127T180746Z.log:5325: identity term
+logs/network-install_20261127T180746Z.log:5326: absolute home path
+logs/network-install_20261127T180746Z.log:5326: identity term
+logs/network-install_20261127T180746Z.log:5327: absolute home path
+logs/network-install_20261127T180746Z.log:5327: identity term
+logs/network-install_20261127T180746Z.log:5328: absolute home path
+logs/network-install_20261127T180746Z.log:5328: identity term
+logs/network-install_20261127T180746Z.log:5329: absolute home path
+logs/network-install_20261127T180746Z.log:5329: identity term
+logs/network-install_20261127T180746Z.log:5330: absolute home path
+logs/network-install_20261127T180746Z.log:5330: identity term
+logs/network-install_20261127T180746Z.log:5331: absolute home path
+logs/network-install_20261127T180746Z.log:5331: identity term
+logs/network-install_20261127T180746Z.log:5332: absolute home path
+logs/network-install_20261127T180746Z.log:5332: identity term
+logs/network-install_20261127T180746Z.log:5333: absolute home path
+logs/network-install_20261127T180746Z.log:5333: identity term
+logs/network-install_20261127T180746Z.log:5334: absolute home path
+logs/network-install_20261127T180746Z.log:5334: identity term
+logs/network-install_20261127T180746Z.log:5335: absolute home path
+logs/network-install_20261127T180746Z.log:5335: identity term
+logs/network-install_20261127T180746Z.log:5336: absolute home path
+logs/network-install_20261127T180746Z.log:5336: identity term
+logs/network-install_20261127T180746Z.log:5337: absolute home path
+logs/network-install_20261127T180746Z.log:5337: identity term
+logs/network-install_20261127T180746Z.log:5338: absolute home path
+logs/network-install_20261127T180746Z.log:5338: identity term
+logs/network-install_20261127T180746Z.log:5339: absolute home path
+logs/network-install_20261127T180746Z.log:5339: identity term
+logs/network-install_20261127T180746Z.log:5340: absolute home path
+logs/network-install_20261127T180746Z.log:5340: identity term
+logs/network-install_20261127T180746Z.log:5341: absolute home path
+logs/network-install_20261127T180746Z.log:5341: identity term
+logs/network-install_20261127T180746Z.log:5342: absolute home path
+logs/network-install_20261127T180746Z.log:5342: identity term
+logs/network-install_20261127T180746Z.log:5343: absolute home path
+logs/network-install_20261127T180746Z.log:5343: identity term
+logs/network-install_20261127T180746Z.log:5344: absolute home path
+logs/network-install_20261127T180746Z.log:5344: identity term
+logs/network-install_20261127T180746Z.log:5345: absolute home path
+logs/network-install_20261127T180746Z.log:5345: identity term
+logs/network-install_20261127T180746Z.log:5346: absolute home path
+logs/network-install_20261127T180746Z.log:5346: identity term
+logs/network-install_20261127T180746Z.log:5347: absolute home path
+logs/network-install_20261127T180746Z.log:5347: identity term
+logs/network-install_20261127T180746Z.log:5348: absolute home path
+logs/network-install_20261127T180746Z.log:5348: identity term
+logs/network-install_20261127T180746Z.log:5349: absolute home path
+logs/network-install_20261127T180746Z.log:5349: identity term
+logs/network-install_20261127T180746Z.log:5350: absolute home path
+logs/network-install_20261127T180746Z.log:5350: identity term
+logs/network-install_20261127T180746Z.log:5351: absolute home path
+logs/network-install_20261127T180746Z.log:5351: identity term
+logs/network-install_20261127T180746Z.log:5352: absolute home path
+logs/network-install_20261127T180746Z.log:5352: identity term
+logs/network-install_20261127T180746Z.log:5353: absolute home path
+logs/network-install_20261127T180746Z.log:5353: identity term
+logs/network-install_20261127T180746Z.log:5354: absolute home path
+logs/network-install_20261127T180746Z.log:5354: identity term
+logs/network-install_20261127T180746Z.log:5355: absolute home path
+logs/network-install_20261127T180746Z.log:5355: identity term
+logs/network-install_20261127T180746Z.log:5356: absolute home path
+logs/network-install_20261127T180746Z.log:5356: identity term
+logs/network-install_20261127T180746Z.log:5357: absolute home path
+logs/network-install_20261127T180746Z.log:5357: identity term
+logs/network-install_20261127T180746Z.log:5358: absolute home path
+logs/network-install_20261127T180746Z.log:5358: identity term
+logs/network-install_20261127T180746Z.log:5359: absolute home path
+logs/network-install_20261127T180746Z.log:5359: identity term
+logs/network-install_20261127T180746Z.log:5360: absolute home path
+logs/network-install_20261127T180746Z.log:5360: identity term
+logs/network-install_20261127T180746Z.log:5361: absolute home path
+logs/network-install_20261127T180746Z.log:5361: identity term
+logs/network-install_20261127T180746Z.log:5362: absolute home path
+logs/network-install_20261127T180746Z.log:5362: identity term
+logs/network-install_20261127T180746Z.log:5363: absolute home path
+logs/network-install_20261127T180746Z.log:5363: identity term
+logs/network-install_20261127T180746Z.log:5364: absolute home path
+logs/network-install_20261127T180746Z.log:5364: identity term
+logs/network-install_20261127T180746Z.log:5365: absolute home path
+logs/network-install_20261127T180746Z.log:5365: identity term
+logs/network-install_20261127T180746Z.log:5366: absolute home path
+logs/network-install_20261127T180746Z.log:5366: identity term
+logs/network-install_20261127T180746Z.log:5367: absolute home path
+logs/network-install_20261127T180746Z.log:5367: identity term
+logs/network-install_20261127T180746Z.log:5368: absolute home path
+logs/network-install_20261127T180746Z.log:5368: identity term
+logs/network-install_20261127T180746Z.log:5369: absolute home path
+logs/network-install_20261127T180746Z.log:5369: identity term
+logs/network-install_20261127T180746Z.log:5370: absolute home path
+logs/network-install_20261127T180746Z.log:5370: identity term
+logs/network-install_20261127T180746Z.log:5371: absolute home path
+logs/network-install_20261127T180746Z.log:5371: identity term
+logs/network-install_20261127T180746Z.log:5372: absolute home path
+logs/network-install_20261127T180746Z.log:5372: identity term
+logs/network-install_20261127T180746Z.log:5373: absolute home path
+logs/network-install_20261127T180746Z.log:5373: identity term
+logs/network-install_20261127T180746Z.log:5374: absolute home path
+logs/network-install_20261127T180746Z.log:5374: identity term
+logs/network-install_20261127T180746Z.log:5375: absolute home path
+logs/network-install_20261127T180746Z.log:5375: identity term
+logs/network-install_20261127T180746Z.log:5376: absolute home path
+logs/network-install_20261127T180746Z.log:5376: identity term
+logs/network-install_20261127T180746Z.log:5377: absolute home path
+logs/network-install_20261127T180746Z.log:5377: identity term
+logs/network-install_20261127T180746Z.log:5378: absolute home path
+logs/network-install_20261127T180746Z.log:5378: identity term
+logs/network-install_20261127T180746Z.log:5379: absolute home path
+logs/network-install_20261127T180746Z.log:5379: identity term
+logs/network-install_20261127T180746Z.log:5380: absolute home path
+logs/network-install_20261127T180746Z.log:5380: identity term
+logs/network-install_20261127T180746Z.log:5381: absolute home path
+logs/network-install_20261127T180746Z.log:5381: identity term
+logs/network-install_20261127T180746Z.log:5382: absolute home path
+logs/network-install_20261127T180746Z.log:5382: identity term
+logs/network-install_20261127T180746Z.log:5383: absolute home path
+logs/network-install_20261127T180746Z.log:5383: identity term
+logs/network-install_20261127T180746Z.log:5384: absolute home path
+logs/network-install_20261127T180746Z.log:5384: identity term
+logs/network-install_20261127T180746Z.log:5385: absolute home path
+logs/network-install_20261127T180746Z.log:5385: identity term
+logs/network-install_20261127T180746Z.log:5386: absolute home path
+logs/network-install_20261127T180746Z.log:5386: identity term
+logs/network-install_20261127T180746Z.log:5387: absolute home path
+logs/network-install_20261127T180746Z.log:5387: identity term
+logs/network-install_20261127T180746Z.log:5388: absolute home path
+logs/network-install_20261127T180746Z.log:5388: identity term
+logs/network-install_20261127T180746Z.log:5389: absolute home path
+logs/network-install_20261127T180746Z.log:5389: identity term
+logs/network-install_20261127T180746Z.log:5390: absolute home path
+logs/network-install_20261127T180746Z.log:5390: identity term
+logs/network-install_20261127T180746Z.log:5391: absolute home path
+logs/network-install_20261127T180746Z.log:5391: identity term
+logs/network-install_20261127T180746Z.log:5392: absolute home path
+logs/network-install_20261127T180746Z.log:5392: identity term
+logs/network-install_20261127T180746Z.log:5393: absolute home path
+logs/network-install_20261127T180746Z.log:5393: identity term
+logs/network-install_20261127T180746Z.log:5394: absolute home path
+logs/network-install_20261127T180746Z.log:5394: identity term
+logs/network-install_20261127T180746Z.log:5395: absolute home path
+logs/network-install_20261127T180746Z.log:5395: identity term
+logs/network-install_20261127T180746Z.log:5396: absolute home path
+logs/network-install_20261127T180746Z.log:5396: identity term
+logs/network-install_20261127T180746Z.log:5397: absolute home path
+logs/network-install_20261127T180746Z.log:5397: identity term
+logs/network-install_20261127T180746Z.log:5398: absolute home path
+logs/network-install_20261127T180746Z.log:5398: identity term
+logs/network-install_20261127T180746Z.log:5399: absolute home path
+logs/network-install_20261127T180746Z.log:5399: identity term
+logs/network-install_20261127T180746Z.log:5400: absolute home path
+logs/network-install_20261127T180746Z.log:5400: identity term
+logs/network-install_20261127T180746Z.log:5401: absolute home path
+logs/network-install_20261127T180746Z.log:5401: identity term
+logs/network-install_20261127T180746Z.log:5402: absolute home path
+logs/network-install_20261127T180746Z.log:5402: identity term
+logs/network-install_20261127T180746Z.log:5403: absolute home path
+logs/network-install_20261127T180746Z.log:5403: identity term
+logs/network-install_20261127T180746Z.log:5404: absolute home path
+logs/network-install_20261127T180746Z.log:5404: identity term
+logs/network-install_20261127T180746Z.log:5427: absolute home path
+logs/network-install_20261127T180746Z.log:5427: identity term
+logs/network-run_20261127T181908Z.log:2: absolute home path
+logs/network-run_20261127T181908Z.log:2: identity term
+logs/network-run_20261127T181908Z.log:4: absolute home path
+logs/network-run_20261127T181908Z.log:4: identity term
+logs/network_experiment_20261127T182703Z.log:2: absolute home path
+logs/network_experiment_20261127T182703Z.log:2: identity term
+logs/network_experiment_20261127T182703Z.log:3: absolute home path
+logs/network_experiment_20261127T182703Z.log:3: identity term
+== audit: FAILED (see logs/audit_20261127T184230Z.log)

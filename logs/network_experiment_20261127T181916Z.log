@@ -1,0 +1,4 @@
+trials per profile: 1, timeout: 20s, interface: lo
+2026-11-27T18:19:19Z profile=a trial=1 ue_log_success=1 start=1795803557.595322529
+2026-11-27T18:19:24Z profile=b trial=1 ue_log_success=1 start=1795803562.766120120
+captures in captures/profile_a and captures/profile_b; analyse with scripts/run_all.sh network-analyze

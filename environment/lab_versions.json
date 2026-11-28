@@ -1,0 +1,10 @@
+{
+  "ueransim_commit": "4f45e18f80b0684f7d6e29f1fea0f579e9243d68",
+  "ueransim_version": "v3.3.0",
+  "open5gs_commit": "00c0b10a4d92a42666e024e412f59a5dc1532969",
+  "open5gs_version": "Open5GS v2.8.0-475-g00c0b10",
+  "mongodb_version": "db version v9.0.8",
+  "tshark_version": "TShark (Wireshark) 4.6.4.",
+  "cmake_version": "cmake version 4.2.3",
+  "meson_version": "1.10.1"
+}

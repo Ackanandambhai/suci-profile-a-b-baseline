@@ -1,0 +1,132 @@
+{
+  "experiment": "suci_latency",
+  "label": "smoke",
+  "parameters": {
+    "iterations": 100,
+    "runs": 1,
+    "warmup": 100,
+    "seed": 20261127,
+    "supi": "imsi-999700000000001",
+    "scheme_input_hex": "0000000010",
+    "timer": "time.perf_counter_ns",
+    "timer_resolution_s": 1e-09,
+    "gc_disabled_in_timed_loops": true
+  },
+  "host": {
+    "cpu_model": "Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz",
+    "logical_cpus": 8,
+    "physical_cores": 4,
+    "memory_gib": 14.99,
+    "os": "Ubuntu 26.04.1 LTS",
+    "kernel": "7.0.0-44-generic",
+    "machine": "x86_64",
+    "virtualised": "none"
+  },
+  "software": {
+    "python": "3.14.7",
+    "python_implementation": "CPython",
+    "cryptography": "50.0.1",
+    "cryptography_openssl": "OpenSSL 4.0.2 25 Aug 2026",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1",
+    "yaml": "6.0.3",
+    "system_openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)"
+  },
+  "conditions": {
+    "timestamp_utc": "2026-11-27T17:25:12.737824+00:00",
+    "loadavg_1_5_15": [
+      0.37646484375,
+      0.28076171875,
+      0.2138671875
+    ],
+    "cpu_percent_system": 0.0,
+    "cpu_freq_mhz": {
+      "current": 800.0,
+      "min": 800.0,
+      "max": 4100.0
+    },
+    "max_temperature_c_by_sensor": {
+      "nvme": 36.85,
+      "pch_cannonlake": 49.0,
+      "iwlwifi_1": 42.0,
+      "coretemp": 52.0
+    },
+    "cpu_governor": "powersave",
+    "intel_no_turbo": "0"
+  },
+  "runs": [
+    {
+      "run": 1,
+      "profile_order": [
+        "B",
+        "A"
+      ],
+      "conditions_start": {
+        "timestamp_utc": "2026-11-27T17:25:12.999487+00:00",
+        "loadavg_1_5_15": [
+          0.34619140625,
+          0.27587890625,
+          0.21240234375
+        ],
+        "cpu_percent_system": 0.0,
+        "cpu_freq_mhz": {
+          "current": 1212.21925,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 36.85,
+          "pch_cannonlake": 49.0,
+          "iwlwifi_1": 44.0,
+          "coretemp": 52.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      },
+      "profiles": {
+        "B": {
+          "recovered_ok": 200,
+          "expected_ok": 200,
+          "distinct_ephemeral_keys": 100,
+          "scheme_output_sizes": [
+            46
+          ]
+        },
+        "A": {
+          "recovered_ok": 200,
+          "expected_ok": 200,
+          "distinct_ephemeral_keys": 100,
+          "scheme_output_sizes": [
+            45
+          ]
+        }
+      },
+      "conditions_end": {
+        "timestamp_utc": "2026-11-27T17:25:13.446057+00:00",
+        "loadavg_1_5_15": [
+          0.34619140625,
+          0.27587890625,
+          0.21240234375
+        ],
+        "cpu_percent_system": 0.0,
+        "cpu_freq_mhz": {
+          "current": 1624.843,
+          "min": 800.0,
+          "max": 4100.0
+        },
+        "max_temperature_c_by_sensor": {
+          "nvme": 36.85,
+          "pch_cannonlake": 49.0,
+          "iwlwifi_1": 44.0,
+          "coretemp": 52.0
+        },
+        "cpu_governor": "powersave",
+        "intel_no_turbo": "0"
+      }
+    }
+  ]
+}
